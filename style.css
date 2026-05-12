@@ -1,4 +1,5 @@
 body{
+    font: roboto, sans-serif;
     height: 60vh;
     display: flex;
     flex-direction: column;
@@ -59,7 +60,7 @@ body{
 
 .container p{
     color: #edebf3;
-    font-size: 80%;
+    font-size: 100%;
     width: 100%;
 }
 
